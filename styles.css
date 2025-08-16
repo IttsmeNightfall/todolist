@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+body, html{
+    height: 100%;
+  }
+
+.top-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    justify-content: center;
+}
+
+.logo{
+    width: 250px;
+    animation-name: floating;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+
+.logo, .container{
+    margin: 15px 0;
+}
+
+body{
+    background-image: url("img/Minimalist-Black-and-White-Wallpaper-Engine-_online-video-cutter.com_.gif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+ul{
+    font-family: "Poppins", sans-serif;
+}
+
+.container{
+    background-color: white;
+    height: 320px;
+    width: 500px;
+    border-radius: 10px;
+    padding: 20px;
+    overflow: hidden;
+    box-shadow: 0px 22px 46px 9px rgba(0,0,0,0.32);
+}
+
+.input-task{
+    background-color: #e2e2e2;
+    border: none;
+    border-radius: 5px;
+    width: 300px;
+    height: 30px;
+    padding-left: 10px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.button-add-task{
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    font-size: 18px;
+    padding: 0 15px;
+    float: right;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.button-add-task:hover{
+    opacity: 0.8;
+}
+
+.button-add-task:active{
+    opacity: 0.6;
+    background-color: #531eb4;
+}
+
+.task-list{
+    height: 100%;
+    width: 100%;
+    list-style: none;
+    margin-top: 40px;
+    overflow: hidden;
+    overflow-y: scroll;
+}
+
+.dragging{
+    opacity: 0.5;
+}
+
+
+.task{
+    background-color: #f2f2f2;
+    box-shadow: 1px 4px 10px rgba(0,0,0,0.2);
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.details{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+
+.container img{
+    width: 25px;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.task:hover img{
+    opacity: 1;    
+}
+
+.done{
+    text-decoration: line-through;
+    background-color: #531eb4;
+    color: white;
+}
+
+.done img{
+    filter: invert();
+}
+
+
+@keyframes floating {
+    0% { transform: translate(0,  0px); }
+    50%  { transform: translate(0, 15px); }
+    100%   { transform: translate(0, -0px); }    
+}
